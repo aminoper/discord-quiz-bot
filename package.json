@@ -1,0 +1,15 @@
+{
+  "name": "discord-quiz-bot",
+  "version": "1.0.0",
+  "description": "Quiz Bot for Discord with OpenAI API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "openai": "^4.9.0",
+    "node-fetch": "^3.3.1"
+  },
+  "type": "module"
+}
